@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+reportlab
+Pillow
+pypdf
+easyocr
+playwright
+youtube-transcript-api
+yt-dlp
